@@ -22,7 +22,7 @@ def main():
         key = list(ids.keys())[0]
         for k,v in ids.items():
     
-            key = k if v > ids[key] else key
+            key = k if v < ids[key] else key
         
         t3[i] = key
         ids.pop(key)
