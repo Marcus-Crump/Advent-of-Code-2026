@@ -9,24 +9,25 @@ def main():
     ids = {}
     
     t3 = [0,0,0]
-
-    for line in data:
-        if line not in ids:
-            ids[line] = 0
+    key = 0
+    i = 0
+    for line in data.strip().split("\n"):
+        key = int(line.strip())
+        if key not in ids:
+            ids[key] = 1
         else:
-            ids[line] += 1
-
+            ids[key] += 1
+    
     for i in range(3):
-        val = next(iter(ids))
-        
+        key = list(ids.keys())[0]
         for k,v in ids.items():
     
-            val = k if v > ids[val] else val
+            key = k if v > ids[key] else key
         
-        t3[i] = val
-        ids.pop(val)
+        t3[i] = key
+        ids.pop(key)
     
-    print(t3[0] , t3[1] , t3[2], sep="\n")
+    return  t3[0] * t3[1] * t3[2]
 
 if __name__ == "__main__":
-    main()
+    print(f"Complete\nResult: {main()}")
