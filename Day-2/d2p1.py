@@ -1,14 +1,6 @@
 import sys
 
-def main():
-    if sys.argv[1] == "-f":
-        name = sys.argv[2]
-
-        with open(name, encoding="utf-8") as f:
-            data = f.read().strip()
-    else:
-        data = sys.argv[1].lower()
-
+def main(data):
     order = {"r":0, "o":1, "y":2, "g":3, "b":4, "v":5}
     steps = 0
 
@@ -26,4 +18,12 @@ def main():
 
 
 if __name__ == "__main__":
-    print(main())
+    if sys.argv[1] == "-f":
+        name = sys.argv[2]
+
+        with open(name, encoding="utf-8") as f:
+            data = f.read().strip()
+    else:
+        data = sys.argv[1].lower()
+
+    print(main(data))
