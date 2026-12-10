@@ -18,7 +18,7 @@ def main():
         if order[c] > i:
             steps += order[c] - i
         elif order[c] < i:
-            steps += 6 - order[c] + i
+            steps += (order["v"] - i) + order[c] + 1
         else:
             steps += 6
 
