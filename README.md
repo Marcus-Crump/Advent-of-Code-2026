@@ -10,3 +10,10 @@ I understand that these little holiday programming problems aren't much to brag 
 
 ## How to use
 The repo should be pretty self explanatory, code may not be as I haven't put any comments in it. Each folder within this repo is a day of the event, titled accordingly. Within each folder, there is the instructions for part 1 and 2, as well as the solutions for each part. e.g. /AoC/Day-1/d1p1.py, where d1 is day 1 and p1 is part 1. The problems input is stored in input.txt, and some folders will contain a text.txt which contains the examples shown in the instructions. Additionally, some problems I needed to write down and plan out, and I have provided that as a pdf as well in some of the folders. Aside from that, I am using Python3, so whenever you want to run a program make sure to use python3 3.14.7.
+## AI Disclosure
+No, I do not use AI, and you'll probably be able to tell based on my messy, inefficient code. 
+<br>
+While I have no issue with AI as a concept and tool, the way it is currently being used and developed is abhorrent. While I, unfortunately, use AI to replace searching the web and talking to mentors (I don't have people to talk to/ask for guidance about most topics of interest), these problems should be simple enough that I don't need to use AI. However, I am still in the beginning of these problems, and if I need to consult a model so that I can learn of a new topic to help solve a puzzle, I will disclose it within the python file. 
+<br>
+##### TLDR
+I don't like AI and am actively trying not use it, but I will use it as a last resort learning tool
